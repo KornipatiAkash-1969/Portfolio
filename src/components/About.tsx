@@ -20,8 +20,8 @@ export default function About() {
     },
     {
       icon: <Award className="w-5 h-5 text-indigo-600" />,
-      title: "AWS Certified",
-      subtitle: "Cloud Practitioner Foundations"
+      title: "AWS Cloud Training",
+      subtitle: "EduBridge & AWS Skill Builder"
     }
   ];
 

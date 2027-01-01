@@ -74,7 +74,7 @@ const skillCategories = [
 ];
 
 const developerToolsAndConcepts = [
-  { category: "Developer Tools", items: ["Git", "GitHub", "Visual Studio Code", "Postman"] },
+  { category: "Developer Tools", items: ["Git", "GitHub", "Visual Studio Code"] },
   { category: "Core Concepts", items: ["Object-Oriented Programming (OOP)", "DBMS", "API Integration", "Responsive Web Design"] }
 ];
 

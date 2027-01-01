@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Code, Github, Layers, CheckCircle2 } from 'lucide-react';
+import { Code, Github, Layers, CheckCircle2, ExternalLink } from 'lucide-react';
 
 interface Project {
   title: string;
@@ -9,6 +9,7 @@ interface Project {
   highlights: string[];
   techStack: string[];
   githubLink: string;
+  demoLink?: string;
 }
 
 const projectsData: Project[] = [
@@ -23,7 +24,8 @@ const projectsData: Project[] = [
       "Built RESTful APIs and integrated SQLite to manage academic records, authentication, and role-based access."
     ],
     techStack: ["React.js", "Node.js", "Express.js", "SQLite", "RESTful APIs", "Role-Based Auth"],
-    githubLink: "https://github.com/KornipatiAkash-1969"
+    githubLink: "https://github.com/KornipatiAkash-1969/Academic-Performance-Management-System",
+    demoLink: "https://academic-performance-nine.vercel.app/"
   },
   {
     title: "Multimodal Emotion Recognition Platform",
@@ -36,10 +38,11 @@ const projectsData: Project[] = [
       "Integrated FastAPI endpoints with a React dashboard to compare facial and vocal predictions using decision-level fusion."
     ],
     techStack: ["Python", "React.js", "FastAPI", "TensorFlow", "OpenCV", "Librosa", "Scikit-learn"],
-    githubLink: "https://github.com/KornipatiAkash-1969"
+    githubLink: "https://github.com/KornipatiAkash-1969/Multimodal-Emotion-Recognition-Platform",
+    demoLink: "https://multimodal-emotion-recognition-phi.vercel.app/"
   },
   {
-    title: "Travel Trip Web Application",
+    title: "Travel Trip Application",
     category: "Responsive Web Application",
     image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     description: "A responsive travel booking application featuring a multi-step booking wizard, cookie-based session authentication, and protected routing.",
@@ -49,7 +52,8 @@ const projectsData: Project[] = [
       "Built trip viewing and cancellation features with form validation, booking confirmation, and responsive layouts."
     ],
     techStack: ["React.js", "JavaScript", "React Router", "CSS3", "Cookie Sessions", "Form Validation"],
-    githubLink: "https://github.com/KornipatiAkash-1969"
+    githubLink: "https://github.com/KornipatiAkash-1969/Travel-Trip-Application",
+    demoLink: "https://travel-trip-three-ecru.vercel.app/login"
   }
 ];
 
@@ -167,20 +171,28 @@ export default function Projects() {
                 </div>
                 
                 {/* Actions */}
-                <div className="pt-4 border-t border-gray-100 flex items-center justify-between">
+                <div className="pt-4 border-t border-gray-100 flex items-center gap-3">
                   <a 
                     href={project.githubLink} 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 px-4 py-2 rounded-lg transition-colors shadow-xs"
+                    className="flex-1 inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 px-4 py-2 rounded-lg transition-colors shadow-xs"
                   >
                     <Github className="h-4 w-4" />
-                    View Code
+                    GitHub
                   </a>
                   
-                  <span className="text-xs text-gray-400 font-medium">
-                    Verified Project
-                  </span>
+                  {project.demoLink && (
+                    <a 
+                      href={project.demoLink} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="flex-1 inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold text-indigo-700 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-4 py-2 rounded-lg transition-colors"
+                    >
+                      <ExternalLink className="h-4 w-4" />
+                      Live Demo
+                    </a>
+                  )}
                 </div>
               </div>
             </motion.div>

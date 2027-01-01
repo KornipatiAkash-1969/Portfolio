@@ -129,7 +129,7 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.5 }}
               >
                 <span className="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
-                <span className="text-xs font-semibold text-gray-800">CCBP 4.0 & AWS Cert</span>
+                <span className="text-xs font-semibold text-gray-800">CCBP 4.0 & AWS Trained</span>
               </motion.div>
             </div>
           </motion.div>

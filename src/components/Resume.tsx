@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Briefcase, Award, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Briefcase, Award, CheckCircle2, ArrowRight, ExternalLink } from 'lucide-react';
 
 const internshipData = {
   role: "Python Developer Intern",
@@ -8,19 +8,29 @@ const internshipData = {
   duration: "Apr 2023 – May 2023",
   type: "Industry Internship",
   responsibilities: [
-    "Developed and debugged Python scripts for data processing and automation tasks.",
-    "Used Pandas and NumPy for data manipulation, analysis, and preprocessing.",
-    "Performed testing, debugging, and documentation to improve code quality and reliability."
+    "Developed a Python-based calculator application implementing fundamental arithmetic operations.",
+    "Applied Python programming concepts to implement application functionality and handle user inputs.",
+    "Improved problem-solving and debugging skills through practical Python development."
   ]
 };
 
-const certifications = [
+interface Certification {
+  title: string;
+  issuer: string;
+  year: string;
+  badge: string;
+  highlight: string;
+  certificateLink?: string;
+}
+
+const certifications: Certification[] = [
   {
     title: "MERN Full Stack Development",
     issuer: "NxtWave CCBP 4.0 (2026)",
     year: "2026",
     badge: "Full Stack MERN",
-    highlight: "Comprehensive full stack program covering JavaScript, React.js, Node.js, Express.js, SQL, HTML, and CSS."
+    highlight: "Comprehensive full stack program covering JavaScript, React.js, Node.js, Express.js, SQL, HTML, and CSS.",
+    certificateLink: "https://certificates.ccbp.in/intensive/irc?id=9JKY32H6DJ"
   },
   {
     title: "Python Programming Certification",
@@ -122,7 +132,7 @@ export default function Resume() {
             </div>
 
             <div className="mt-6 pt-5 border-t border-gray-200/60 flex items-center justify-between text-xs text-gray-500">
-              <span>Domain: Data Processing & Python Automation</span>
+              <span>Domain: Python Application Development</span>
               <span className="font-semibold text-indigo-600">Verified Internship</span>
             </div>
           </motion.div>
@@ -163,6 +173,20 @@ export default function Resume() {
                     <p className="text-xs text-gray-600 leading-relaxed">
                       {cert.highlight}
                     </p>
+
+                    {cert.certificateLink && (
+                      <div className="mt-3 pt-2.5 border-t border-gray-100">
+                        <a
+                          href={cert.certificateLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 hover:text-indigo-800 transition-colors"
+                        >
+                          <ExternalLink className="w-3.5 h-3.5" />
+                          View Certificate
+                        </a>
+                      </div>
+                    )}
                   </div>
                 ))}
               </div>

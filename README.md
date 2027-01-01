@@ -37,9 +37,9 @@ Computer Science and Engineering graduate with hands-on experience in **JavaScri
 
 - 🎓 **B.Tech in Computer Science and Engineering:** Hindustan Institute of Technology and Science, Chennai (2020 – 2024, **CGPA: 7.99** / 10).
 - 🚀 **MERN Full Stack Program:** NxtWave CCBP 4.0 (2025 – 2026) — JavaScript, React.js, Node.js, Express.js, SQL, HTML, CSS.
-- 💼 **Industry Internship:** Python Developer Intern at **HDLC Technologies, Chennai** (Apr 2023 – May 2023), automating data processing pipelines with Pandas & NumPy.
+- 💼 **Industry Internship:** Python Developer Intern at **HDLC Technologies, Chennai** (Apr 2023 – May 2023) — developed a Python-based calculator application implementing fundamental arithmetic operations and improved problem-solving and debugging skills through practical Python development.
 - 📜 **Verified Certifications:**
-  - MERN Full Stack Development — NxtWave CCBP 4.0 (2026)
+  - MERN Full Stack Development — NxtWave CCBP 4.0 (2026) — [View Certificate](https://certificates.ccbp.in/intensive/irc?id=9JKY32H6DJ)
   - Python Programming Certification — Udemy
   - AWS Cloud Practitioner Training — EduBridge & AWS Skill Builder
 
@@ -48,18 +48,21 @@ Computer Science and Engineering graduate with hands-on experience in **JavaScri
 ## 🌟 Featured Projects
 
 ### 1. 🎓 Academic Performance Management System
+- **Links:** [GitHub](https://github.com/KornipatiAkash-1969/Academic-Performance-Management-System) • [Live Demo](https://academic-performance-nine.vercel.app/)
 - **Tech Stack:** React.js, Node.js, Express.js, SQLite, RESTful APIs
 - Developed a full-stack academic management application featuring role-based dashboards for teachers, students, and coordinators.
 - Implemented student and subject management, assessments, marks entry, grade tracking, and academic performance monitoring.
 - Built RESTful APIs and integrated SQLite to manage academic records, authentication, and role-based access.
 
 ### 2. 🧠 Multimodal Emotion Recognition Platform
+- **Links:** [GitHub](https://github.com/KornipatiAkash-1969/Multimodal-Emotion-Recognition-Platform) • [Live Demo](https://multimodal-emotion-recognition-phi.vercel.app/)
 - **Tech Stack:** Python, React.js, FastAPI, TensorFlow, OpenCV, Librosa, Scikit-learn
 - Developed a multimodal platform combining facial expression analysis and speech emotion recognition to classify seven emotions.
 - Implemented a CNN-based facial emotion model and an MLP-based speech classifier using Librosa MFCC features.
 - Integrated FastAPI endpoints with a React dashboard to compare facial and vocal predictions using decision-level fusion.
 
-### 3. ✈️ Travel Trip Web Application
+### 3. ✈️ Travel Trip Application
+- **Links:** [GitHub](https://github.com/KornipatiAkash-1969/Travel-Trip-Application) • [Live Demo](https://travel-trip-three-ecru.vercel.app/login)
 - **Tech Stack:** React.js, JavaScript, React Router, CSS3, Cookie Auth, Protected Routes
 - Developed a responsive travel booking application with a five-step wizard for trip details, dates, guests, and assistance.
 - Implemented authentication, protected routes, cookie-based session management, and login and logout functionality.
@@ -77,7 +80,7 @@ Computer Science and Engineering graduate with hands-on experience in **JavaScri
 | **Databases** | SQLite, MySQL |
 | **Machine Learning & Vision** | TensorFlow, Keras, OpenCV, Scikit-learn, Librosa |
 | **Authentication & Security** | JWT, Cookie-Based Sessions, Protected Routes |
-| **Developer Tools** | Git, GitHub, Visual Studio Code, Postman |
+| **Developer Tools** | Git, GitHub, Visual Studio Code |
 | **Core Concepts** | OOP, DBMS, API Integration, Responsive Web Design |
 | **Soft Skills** | Communication, Teamwork, Problem-Solving, Adaptability, Time Management |
 | **Languages** | Telugu (Native), English (Fluent), Hindi (Basic) |
